@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-obsidian-950 text-white font-sans;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+@layer components {
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-gold-500 via-gold-400 to-gold-500 px-5 py-2.5 text-sm font-semibold text-black shadow-lg shadow-gold-500/20 transition-all hover:brightness-110 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-gold-500/60 bg-transparent px-5 py-2.5 text-sm font-medium text-gold-400 transition-all hover:border-gold-400 hover:bg-gold-500/10 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg border border-white/15 bg-obsidian-800 px-4 py-2 text-sm font-medium text-white transition-all hover:border-white/30 hover:bg-obsidian-700 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .card-luxury {
+    @apply rounded-2xl border border-white/10 bg-obsidian-900/90 backdrop-blur-sm transition-all;
+  }
+
+  .input-luxury {
+    @apply w-full rounded-lg border border-white/15 bg-obsidian-950 px-3.5 py-2.5 text-sm text-white placeholder-neutral-500 outline-none transition focus:border-gold-500 focus:ring-1 focus:ring-gold-500;
+  }
+
+  .label-luxury {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wider text-neutral-300;
+  }
+}
+
+/* Subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0d0d0d;
+}
+::-webkit-scrollbar-thumb {
+  background: #2b2412;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
