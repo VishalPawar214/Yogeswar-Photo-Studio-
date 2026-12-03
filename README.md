@@ -101,3 +101,4 @@ Yogeswar-Photography-Studio/
 - **Never** expose your Supabase `service_role` key in `.env` or frontend source code.
 - Only `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` are used in the client.
 - All authorization rules (manual payment verification, private galleries, role escalation prevention, authoritative package pricing) are enforced directly in PostgreSQL RLS policies and triggers.
+# Yogeswar-Photo-Studio-
